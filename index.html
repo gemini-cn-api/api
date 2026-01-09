@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <title>【2025最新】Gemini 3API中转站 | AI大模型API集成 | Gemini API 谷歌课堂播客功能解析</title>
+    <meta name="description" content="2025年专业Gemini 3API中转站(jeniya.chat)，提供稳定Gemini API、ChatGPT、Claude等AI大模型API接口。最新资讯：谷歌课堂借力Gemini推出教学内容转播客功能。国内直连，低成本，注册即送免费额度！">
+    <meta name="keywords" content="Gemini 3API中转站,AI大模型API,Gemini API,谷歌课堂Gemini,AI播客生成,免费API接口,ChatGPT API中转,Claude API,API中转平台">
+    <meta property="og:title" content="【2025最新】Gemini 3API中转站 | AI大模型API集成平台">
+    <meta property="og:description" content="谷歌推出Gemini播客生成功能！来Jeniya获取同款Gemini API。支持GPT-4o/Claude 3.5/Deepseek全系列模型，国内直连稳定快速，注册即送免费额度！">
+    <meta property="og:url" content="https://jeniya.chat/">
+    <meta property="twitter:title" content="【2025最新】Gemini 3API中转站 | Jeniya AI API服务">
+    <meta property="twitter:description" content="专业AI大模型API中转平台，提供Gemini/ChatGPT/Claude免费API接口。国内直连稳定快速，注册即送免费额度！">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta charSet="utf-8" />
+    <meta http-equiv='content-language' content='zh-CN'>
+    <link rel="icon" href="/openai.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #fff;
+            overflow-x: hidden;
+        }
+        .container {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .content {
+            text-align: center;
+            max-width: 900px;
+        }
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            background: -webkit-linear-gradient(45deg, var(--color-1), var(--color-2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0px 0px 20px rgba(255,255,255,0.1);
+        }
+        h2.subtitle {
+            font-size: 28px;
+            color: #e0e0e0;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            color: #cccccc;
+        }
+        .button {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(90deg, #007bff, #00c6ff);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 22px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+        }
+        .button:hover {
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 123, 255, 0.6);
+        }
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #2a2a2a 0%, #1a1a1a 100%);
+            z-index: -2;
+        }
+        .background-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--color-1), var(--color-2));
+            z-index: -1;
+            opacity: 0.15;
+        }
+        .arrow-down {
+            position: absolute;
+            bottom: 30px;
+            cursor: pointer;
+            font-size: 32px;
+            color: #00c6ff;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.7; }
+        }
+
+        /* Content Sections */
+        .markdown-content {
+            padding: 40px;
+            background-color: rgba(30, 30, 30, 0.95);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #333;
+            border-radius: 16px;
+            margin: 20px auto;
+            max-width: 900px;
+            backdrop-filter: blur(10px);
+        }
+        .markdown-content h2 {
+            font-size: 32px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            color: #fff;
+            border-bottom: 2px solid var(--color-1);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        .markdown-content h3 {
+            font-size: 24px;
+            color: #00c6ff;
+            margin-top: 25px;
+        }
+        .markdown-content p, .markdown-content li {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #ddd;
+        }
+        .markdown-content ul {
+            padding-left: 20px;
+        }
+        .markdown-content li {
+            margin-bottom: 10px;
+        }
+        .markdown-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #252525;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .markdown-content th, .markdown-content td {
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: left;
+        }
+        .markdown-content th {
+            background-color: #333;
+            color: #00c6ff;
+        }
+
+        /* Highlight & Links */
+        .highlight-text {
+            color: #ffd700;
+            font-weight: bold;
+        }
+        .link-highlight {
+            color: #00c6ff;
+            text-decoration: none;
+            border-bottom: 1px dashed #00c6ff;
+            transition: all 0.3s;
+        }
+        .link-highlight:hover {
+            color: #fff;
+            background-color: #007bff;
+            border-bottom: none;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+
+        /* News Box */
+        .news-box {
+            background: linear-gradient(135deg, #2c3e50, #000000);
+            border-left: 5px solid #00c6ff;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .news-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #00c6ff;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Code Block */
+        pre {
+            background-color: #111;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid #444;
+        }
+        code {
+            font-family: 'Courier New', Courier, monospace;
+            color: #a5d6ff;
+        }
+
+        /* Mobile Styles */
+        @media screen and (max-width: 767px) {
+            .container { padding-top: 100px; }
+            h1 { font-size: 32px; }
+            h2.subtitle { font-size: 20px; }
+            .button { font-size: 18px; padding: 12px 30px; }
+            .markdown-content { padding: 20px; margin: 10px; }
+            .markdown-content h2 { font-size: 24px; }
+            .markdown-content table { display: block; overflow-x: auto; }
+            .arrow-down { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+    <div class="background-overlay"></div>
+
+    <div class="container">
+        <div class="content">
+            <h1>Gemini 3API中转站 - 2025最新AI大模型API平台</h1>
+            <h2 class="subtitle">一站式接入Gemini、ChatGPT、Claude、Deepseek大模型接口</h2>
+            <p>🔥 <strong>谷歌课堂播客同款技术</strong> | ⚡ 国内直连低延迟 | 💯 稳定商用接口</p>
+            <a href="https://jeniya.chat/" target="_self" class="button">🚀 立即免费获取Gemini API Key</a>
+            <p style="margin-top: 20px; font-size: 16px; opacity: 0.8;">今日日期：<strong id="curdate" style="color: #00c6ff;"></strong> (实时更新)</p>
+        </div>
+        <div class="arrow-down" onclick="scrollToContent()">⬇️ 探索更多功能</div>
+    </div>
+
+    <!-- Main Content Section -->
+    <section class="markdown-content" id="more-content">
+
+        <!-- News Section: Combining the provided latest info -->
+        <div class="news-box">
+            <span class="news-title">📢 2025最新行业资讯：谷歌课堂新工具借力Gemini</span>
+            <p><strong>AI正在重塑教育！</strong> 谷歌最新推出了一款由 <strong>Gemini</strong> 驱动的新工具，现已登陆谷歌课堂。教师可借助它生成播客风格的音频课程，通过访谈、圆桌讨论等形式，将枯燥的教学内容转化为生动的音频，助力学生更深入地理解知识。</p>
+            <p>想在您的应用中集成同样的<strong>语音生成</strong>或<strong>智能对话</strong>能力吗？通过 <a href="https://jeniya.chat/" class="link-highlight">Jeniya API中转站</a>，您可以直接调用同款 Gemini API，轻松构建属于您的AI应用！</p>
+        </div>
+
+        <h2>什么是Gemini 3API中转站？</h2>
+        <p><a href="https://jeniya.chat/" class="link-highlight">Jeniya.chat</a> 是专为开发者打造的 <strong>AI大模型API中转服务平台</strong>。我们解决了国内用户无法直接访问 Google Gemini、OpenAI 等官方接口的痛点。</p>
+        <p>通过我们的 <strong>Gemini 3API中转站</strong>，您无需科学上网，即可在任何网络环境下稳定调用全球顶尖的AI模型。</p>
+
+        <h2>为什么选择 Jeniya API 中转服务？</h2>
+        <ul>
+            <li>✅ <strong>全模型支持</strong>：聚合 <strong>Gemini 1.5 Pro/Flash</strong>、ChatGPT-4o、Claude 3.5 Sonnet、Deepseek V3 等全网最热模型。</li>
+            <li>✅ <strong>国内直连</strong>：优化线路，国内服务器直接请求，延迟低至 50ms，像访问百度一样快。</li>
+            <li>✅ <strong>超低成本</strong>：价格仅为官方的 4-6 折，按量计费，无过期时间，注册即送免费额度。</li>
+            <li>✅ <strong>兼容性强</strong>：完全兼容 OpenAI 接口格式，无需修改代码逻辑，只需替换 Base URL 和 API Key。</li>
+        </ul>
+
+        <h2>热门API接口对比：官方 VS 中转站</h2>
+        <table>
+            <tr>
+                <th>对比维度</th>
+                <th>官方 Gemini API</th>
+                <th><a href="https://jeniya.chat/" class="link-highlight">Jeniya Gemini 3API中转</a></th>
+            </tr>
+            <tr>
+                <td><strong>访问网络</strong></td>
+                <td>需特殊网络环境</td>
+                <td>✅ <strong>国内直接访问</strong></td>
+            </tr>
+            <tr>
+                <td><strong>支付方式</strong></td>
+                <td>美元信用卡</td>
+                <td>✅ <strong>支付宝/微信支付</strong></td>
+            </tr>
+            <tr>
+                <td><strong>账号封禁风险</strong></td>
+                <td>高（风控严格）</td>
+                <td>✅ <strong>零风险（平台兜底）</strong></td>
+            </tr>
+            <tr>
+                <td><strong>响应速度</strong></td>
+                <td>波动大，延迟高</td>
+                <td>✅ <strong>CDN加速，极速响应</strong></td>
+            </tr>
+        </table>
+
+        <h2>如何调用 Gemini API (Python示例)</h2>
+        <p>使用 Jeniya 中转服务非常简单，我们的接口格式与 OpenAI 保持一致，这意味着您可以直接使用现有的生态库。</p>
+        <pre><code>
+import openai
+
+# 1. 设置您的 Jeniya API Key
+openai.api_key = "sk-xxxxxxxxxxxxxxxxxxxxxxxx" 
+
+# 2. 设置 API Base URL (关键步骤)
+openai.api_base = "https://jeniya.chat/v1"
+
+# 3. 调用 Gemini 模型 (或其他模型如 gpt-4o, claude-3-5-sonnet)
+response = openai.ChatCompletion.create(
+  model="gemini-1.5-pro-latest", 
+  messages=[
+        {"role": "system", "content": "你是一个资深的教育专家。"},
+        {"role": "user", "content": "请模仿谷歌课堂的Gemini新功能，将'牛顿第一定律'改写成一段有趣的播客对话脚本。"}
+    ]
+)
+
+print(response.choices[0].message.content)
+        </code></pre>
+
+        <h2>常见问题 (FAQ)</h2>
+        <h3>Q: Gemini API中转站稳定吗？</h3>
+        <p>A: 非常稳定。我们采用企业级高防服务器集群，承诺 99.9% 的在线率，支持高并发商业调用。</p>
+
+        <h3>Q: 谷歌课堂提到的“播客生成”功能，我能通过API实现吗？</h3>
+        <p>A: 当然可以！通过调用 <a href="https://jeniya.chat/" class="link-highlight">Jeniya.chat</a> 提供的 Gemini 1.5 Pro 模型，您可以利用其强大的长文本理解和多模态能力，编写Prompt让AI生成播客脚本，再结合TTS（语音合成）接口，即可完美复刻该功能。</p>
+
+        <h3>Q: 如何开始使用？</h3>
+        <p>点击下方按钮注册，系统自动赠送测试额度，您可以立即测试 Gemini 或 Deepseek 等模型的效果。</p>
+
+        <div style="text-align: center; margin-top: 40px; margin-bottom: 20px;">
+            <a href="https://jeniya.chat/" target="_self" class="button">👉 立即注册 Jeniya，开启AI之旅</a>
+        </div>
+
+    </section>
+
+    <footer style="text-align: center; padding: 20px; color: #666; font-size: 14px;">
+        <p>&copy; 2025 Jeniya API Relay Station. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // 动态颜色背景逻辑
+        const colors = [
+            ['#00c6ff', '#0072ff'], // Blue
+            ['#f12711', '#f5af19'], // Orange/Red
+            ['#8E2DE2', '#4A00E0'], // Purple
+            ['#11998e', '#38ef7d'], // Green
+            ['#FF0099', '#493240']  // Pink
+        ];
+        const randomIndex = Math.floor(Math.random() * colors.length);
+        const [color1, color2] = colors[randomIndex];
+        document.documentElement.style.setProperty('--color-1', color1);
+        document.documentElement.style.setProperty('--color-2', color2);
+
+        // 滚动逻辑
+        function scrollToContent() {
+            document.getElementById('more-content').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 自动更新时间逻辑 (格式：2025年03月05日 星期三)
+        function updateDate() {
+            const date = new Date();
+            const options = { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' };
+            // 使用中文格式化
+            document.getElementById('curdate').textContent = date.toLocaleDateString('zh-CN', options);
+        }
+
+        updateDate();
+        // 每天凌晨自动刷新（虽然静态页通常靠刷新触发，但防止用户长期挂机）
+        setInterval(updateDate, 60000); 
+    </script>
+</body>
+</html>
